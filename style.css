@@ -363,6 +363,144 @@ body{
     font-weight: bold;
 }
 
+/* ================= PRODUTOS À VENDA ================= */
+.produtos-venda {
+    width: 90%;
+    max-width: 1440px;
+    margin: 100px auto;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.produtos-venda {
+    width: 90%;
+    max-width: 1440px;
+    margin: 100px auto;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.venda-cabecalho h3 {
+    color: #F3F4F6;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.venda-cabecalho p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.venda-controles{
+    display: flex;
+    gap: 12px;
+}
+
+.venda-seta{
+    width: 42px;
+    height: 42px;
+    border: 1px solid #491f71;
+    border-radius: 10px;
+    background: #161616;
+    color: #D4FF3F;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.venda-seta:hover {
+    background: #491f71;
+    color: #fff;
+}
+/*SLIDER*/
+.venda-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.venda-lista {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    transition: transform 0.4s ease;
+}
+
+.venda-linha {
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+.venda-lista .produto {
+    flex: 0 0 calc((100% - 60px) / 4);
+    min-width: 0;
+}
+
+/*GRADE FIXA DE PRODUTOS*/
+.venda-lista .produto {
+    flex: 0 0 calc((100% - 60px) / 4);
+    min-width: 0;
+}
+
+@media (max-width: 900px) {
+    .venda-lista .produto {
+        flex-basis: calc((100% - 20px) / 2);
+    }
+}
+
+@media (max-width: 600px) {
+    .venda-lista .produto {
+        flex-basis: 100%;
+    }
+}
+/* ================= RESPONSIVIDADE DOS PRODUTOS À VENDA ================= */
+
+@media (max-width: 900px){
+
+    #lista-produtos-venda .produto{
+        flex-basis: calc((100% - 20px) / 2);
+    }
+
+}
+
+@media (max-width: 600px){
+
+    .produtos-venda{
+        width: 92%;
+        margin: 40px auto;
+        padding: 18px 12px;
+    }
+
+    .venda-cabecalho{
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .venda-cabecalho h3{
+        font-size: 22px;
+    }
+
+    .venda-cabecalho p{
+        font-size: 13px;
+    }
+
+    .venda-controles{
+        align-self: flex-end;
+    }
+
+    .venda-seta{
+        width: 36px;
+        height: 36px;
+    }
+
+    #lista-produtos-venda .produto{
+        flex-basis: 100%;
+    }
+
+}
+
 /*cria o botao para adicionar ao carrinho*/
 .adicionar-prod{
     position: relative;
@@ -554,234 +692,35 @@ body{
     color: rgba(255, 255, 255, 0.4);
 }
 
-/*=================aqui cria o css do login=================*/
-
-.area-login{
-    width: 90%; /*ALTERAÇÃO: adapta a largura em telas menores*/
-    max-width: 400px;
-    padding: 30px;
-    margin: 100px auto;
-    background-color: #121218;
-    border: 1px solid #8a2be2;
-    border-radius: 20px;
-    box-sizing: border-box;
-    box-shadow: 0 0 20px rgba(138, 43, 226, 0.35);
-}
-
-.area-login input:not([type="checkbox"]){
-    width: 100%; /*ALTERAÇÃO: acompanha a largura do card*/
-
-    background-color: #121218;
-    color: rgb(239, 231, 231);
-    border: 1px solid #8a2be2;
-    border-radius: 8px;
-    margin: 0 0 20px;
-    padding: 10px;
-    box-sizing: border-box;
-}
-
-.area-login input::placeholder{
-    color: rgba(255, 255, 255, 0.4);
-}
-
-.area-login input[type="checkbox"]{
-    width: auto;
-    margin: 4px;
-    cursor: pointer;
-}
-
-.area-login label{
-    display: block;
-    text-align: left;
-    margin-bottom: 8px;
-}
-
-/*===============cria o botao de entrar no login===============*/
-
-.botao-entrar{
-    margin-top: 10px;
-    margin-bottom: 24px;
-    color: rgb(239, 231, 231);
-    padding: 10px 40px; /*ALTERAÇÃO: botão com largura mais equilibrada*/
-    border-radius: 10px;
-    cursor: pointer; /*quando passa o mouse mostra q e clicavel*/
-    border: 0; /*remove qualquer borda padrao ao redor do botao*/
-    background-color: #6a20af;
-    box-shadow: #dbc1f4;
-    letter-spacing: 1.5px;
-    transition: all 0.3s ease;
-}
-
-.botao-entrar:hover{
-    color: rgb(12, 11, 11);
-    background-color: #D4FF3F;
-    box-shadow: #dbc1f4;
-    transform: scale(1.05);
-    box-shadow: 0 0 15px rgba(212, 255, 63, 0.15);
-}
-
-.botao-entrar:active{
-    background-color: #6a20af;
-    box-shadow: #dbc1f4;
-    transition: 100ms;
-}
-
-.cadastro p{
-    color: rgba(255, 255, 255, 0.4);
-}
-
-.cadastro a{
-    color: #E879F9;
-    text-decoration: none;
-}
-
-.cadastro a:hover{
-    color: #FF9AEC;
-}
-
-/*===============Cria o botao de voltar===============*/
-
-.botao-voltar{
-    background-color: #121218;
-    color: rgb(239, 231, 231);
-    border: 1px solid #8a2be2;
-    border-radius: 8px;
-    padding: 10px 20px;
-    cursor: pointer;
-    letter-spacing: 1.5px;
-    transition: all 0.3s ease;
-}
-
-.botao-voltar:hover{
-    background-color: #D4FF3F;
-    color: rgb(12, 11, 11);
-    transform: scale(1.05);
-    box-shadow: 0 0 10px rgba(212, 255, 63, 0.15);
-}
-
-/*===============Aqui cria o css do carrinho===============*/
-.container-carrinho{
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 25px;
-    width: 90%;
-    max-width: 1200px;
-    margin: 40px auto;
-    align-items: start;
-}
-
-.card-carrinho{
-    width: 100%; /*adapta a largura à tela*/
-    max-height: 900px;
-    padding: 30px;
-    gap: 25px;
-    background-color: #0A0A0C;
-    border: 1px solid rgb(138, 43, 226);
-    border-radius: 20px;
-}
-
-.total-carrinho{
-    width: 100%;
-    margin: 0;
-    background-color: #0A0A0C;
-    border: 1px solid #8a2be2;
-    border-radius: 20px;
-}
-
-.quantidade-prod{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-.quantidade-prod button,
-.remover-prod{
-    background: transparent;
-    border: none;
-    color: white;
-    cursor: pointer;
-    font-size: 18px;
-}
-
-.remover-prod{
-    color: #E879F9;
-    padding: 8; 
-    transition: 0.3s;
-}
-
-.remover-prod:hover{
-    color: #cb4e61;
-    transform: scale(1.15);
-}
-
-.item-carrinho{
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    padding: 20px 0;
-    text-align: left;
-    border-bottom: 1px solid rgba(255,255,255,0.15);
-}
-
-.item-carrinho img{ 
-    width: 120px;
-    height: 120px;
-    object-fit: cover;
-    border-radius: 16px;
-    box-shadow: 0 10px 12px rgba(255, 255, 255, 0.06);
-
-}
-
-.info-prod{
-    flex: 1;
-    min-width: 0;
-}
-
-.item-prod h3{
-    margin-bottom: 15px;
-}
-
-.info-prod p{
-    margin: 10px 0;
-}
-
-.cor-pro-p{
-    color: rgba(255, 255, 255, 0.4);
-}
-
-.botao-finalizar{
-    background-color: #8a2be2;
-    color: white;
-    padding: 10px 25px;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    letter-spacing: 1.5px;
-    transition: all 0.3s ease;
-    margin-bottom: 10px;
-}
-
-.botao-finalizar:hover{
-    background-color: #D4FF3F;
-    color: rgb(12, 11, 11);
-    transform: scale(1.05);
-    box-shadow: 0 0 10px rgba(212, 255, 63, 0.15);
-}
-
-/* INICIO DO FOOTER */
+/*INICIO DO FOOTER*/
 .footer{
     width: 100%;
     color: #F3F4F6;
     background-color: #161616;
+    text-align: left;
 }
 
-/* CONTEÚDO PRINCIPAL DO FOOTER */
+/*CONTEÚDO PRINCIPAL DO FOOTER*/
 .footer-conteudo{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     padding: 3rem 3.5rem;
     gap: 2rem;
 }
-/* LOGO E REDES SOCIAIS */
+
+/*PARTE SUPERIOR*/
+.footer-superior{
+    grid-template-columns: repeat(2, 1fr);
+    background: linear-gradient(
+        180deg,
+        #491f71 0%,
+        #39165a 55%,
+        #28143a 85%,
+        #161616 100%
+    );
+}
+
+/*LOGO E REDES SOCIAIS*/
 .footer-redes{
     display: flex;
     flex-direction: column;
@@ -853,7 +792,7 @@ body{
 .input-group{
     display: flex;
     align-items: center;
-    background-color: #39165a;
+    background-color: #000000;
     border-radius: 12px;
 }
 
@@ -867,6 +806,70 @@ body{
     background-color: #25d366;
 }
 
+/*PARTE INFERIOR DO FOOTER*/
+.footer-inferior{
+    grid-template-columns: 1fr 1.5fr 1fr;
+    align-items: start;
+}
+
+/*LOGO*/
+.footer-logo h3{
+    margin-top: 0;
+    color: white;
+}
+
+.footer-logo h3 span{
+    color: #D4FF3F;
+}
+
+.footer-logo p{
+    color: #D4FF3F;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+
+/*HISTÓRIA DA EMPRESA*/
+.footer-historia h3,
+.footer-encontrar h3{
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.footer-historia p{
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/*ONDE ENCONTRAR*/
+.footer-encontrar{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-encontrar p,
+.footer-encontrar a{
+    font-size: 14px;
+    margin: 0;
+}
+
+/*MAPA DA LOCALIZAÇÃO*/
+.footer-mapa{
+    width: 110%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #491f71;
+}
+
+.footer-mapa iframe{
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
 /* ================= RESPONSIVIDADE ================= */
 
 /*adapta o site para tablets e telas menores que 900px*/
