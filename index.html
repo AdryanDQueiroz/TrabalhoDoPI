@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
     <link rel="stylesheet" href="style.css">
-     
+    <link rel="stylesheet" href="responsividade.css">
 </head>
 <body>
 
@@ -46,6 +46,18 @@
             <input type="text" placeholder="Pesquisar">
         </div>
 
+        <!-- ================= Carrinho ================== -->
+        <div class="user">
+            <a href="carrinho.html" class="carrinho">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+
+            <!-- =============== Usuário ================ -->
+            <a href="login.html" class="icone-user">
+                <i class="fa-solid fa-circle-user"></i>
+            </a>
+        </div>
+        
         <!-- ============= Menu da nav ============= -->
         <nav>
             <ul>
@@ -61,6 +73,7 @@
                     <a href="#contato"><h3 class="font-orbitron-menor">contato</h3></a>
                 </li>
             </ul>
+            
         </nav>
     </header>
 
@@ -563,7 +576,7 @@
 </section>
 
 <!-- ================= ENCOMENDA ====================== -->
-    <main class="-container-encomenda">
+    <main class="container-encomenda">
      <div class = "card-encomenda">
         <div class="font-card-principal">
             <h2 class="font-orbitron">
@@ -574,6 +587,7 @@
             <a href="https://wa.me/5511971182993" target="_blank" rel="noopener noreferrer" class="botao-contato">CLIQUE AQUI ➜</a>
         </div>
      </div>
+    </main>
 <script>
 // ================= SLIDERS PRODUTOS À VENDA =================
 const linhasProdutos = document.querySelectorAll(".venda-linha");
@@ -735,6 +749,18 @@ linhasProdutos.forEach(linha => {
         <!-- COLUNA 3: ONDE ENCONTRAR -->
         <section class="footer-encontrar">
             <h3 class="font-orbitron">Onde encontrar</h3>
+
+    <div class="footer-mapa">
+        <iframe
+            src="https://maps.google.com/maps?q=-23.5377391,-46.6139513&z=14&output=embed"
+            width="100%"
+            height="200"
+            style="border:0;"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+    </div>
         <p>
             <i class="fa-solid fa-location-dot"></i>
              São Paulo - SP

@@ -127,6 +127,219 @@ body{
     color: #D4FF3F;
 }
 
+/*=================aqui cria o css do login=================*/
+
+.area-login{
+    width: 90%; /*ALTERAÇÃO: adapta a largura em telas menores*/
+    max-width: 400px;
+    padding: 30px;
+    margin: 100px auto;
+    background-color: #121218;
+    border: 1px solid #8a2be2;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.35);
+}
+
+.area-login input:not([type="checkbox"]){
+    width: 100%; /*ALTERAÇÃO: acompanha a largura do card*/
+
+    background-color: #121218;
+    color: rgb(239, 231, 231);
+    border: 1px solid #8a2be2;
+    border-radius: 8px;
+    margin: 0 0 20px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.area-login input::placeholder{
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.area-login input[type="checkbox"]{
+    width: auto;
+    margin: 4px;
+    cursor: pointer;
+}
+
+.area-login label{
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+/*===============cria o botao de entrar no login===============*/
+
+.botao-entrar{
+    margin-top: 10px;
+    margin-bottom: 24px;
+    color: rgb(239, 231, 231);
+    padding: 10px 40px; /*ALTERAÇÃO: botão com largura mais equilibrada*/
+    border-radius: 10px;
+    cursor: pointer; /*quando passa o mouse mostra q e clicavel*/
+    border: 0; /*remove qualquer borda padrao ao redor do botao*/
+    background-color: #6a20af;
+    box-shadow: #dbc1f4;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+}
+
+.botao-entrar:hover{
+    color: rgb(12, 11, 11);
+    background-color: #D4FF3F;
+    box-shadow: #dbc1f4;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(212, 255, 63, 0.15);
+}
+
+.botao-entrar:active{
+    background-color: #6a20af;
+    box-shadow: #dbc1f4;
+    transition: 100ms;
+}
+
+.cadastro p{
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.cadastro a{
+    color: #E879F9;
+    text-decoration: none;
+}
+
+.cadastro a:hover{
+    color: #FF9AEC;
+}
+
+/*===============Cria o botao de voltar===============*/
+
+.botao-voltar{
+    background-color: #121218;
+    color: rgb(239, 231, 231);
+    border: 1px solid #8a2be2;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+}
+
+.botao-voltar:hover{
+    background-color: #D4FF3F;
+    color: rgb(12, 11, 11);
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(212, 255, 63, 0.15);
+}
+
+/*===============Aqui cria o css do carrinho===============*/
+.container-carrinho{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    align-items: start;
+}
+
+.card-carrinho{
+    width: 100%; /*adapta a largura à tela*/
+    max-height: 900px;
+    padding: 30px;
+    gap: 25px;
+    background-color: #0A0A0C;
+    border: 1px solid rgb(138, 43, 226);
+    border-radius: 20px;
+}
+
+.total-carrinho{
+    width: 100%;
+    margin: 0;
+    background-color: #0A0A0C;
+    border: 1px solid #8a2be2;
+    border-radius: 20px;
+}
+
+.quantidade-prod{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.quantidade-prod button,
+.remover-prod{
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.remover-prod{
+    color: #E879F9;
+    padding: 8; 
+    transition: 0.3s;
+}
+
+.remover-prod:hover{
+    color: #cb4e61;
+    transform: scale(1.15);
+}
+
+.item-carrinho{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    text-align: left;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.item-carrinho img{ 
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 10px 12px rgba(255, 255, 255, 0.06);
+
+}
+
+.info-prod{
+    flex: 1;
+    min-width: 0;
+}
+
+.item-prod h3{
+    margin-bottom: 15px;
+}
+
+.info-prod p{
+    margin: 10px 0;
+}
+
+.cor-pro-p{
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.botao-finalizar{
+    background-color: #8a2be2;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+
+.botao-finalizar:hover{
+    background-color: #D4FF3F;
+    color: rgb(12, 11, 11);
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(212, 255, 63, 0.15);
+}
+
 /* ================= PRINCIPAL ================= */
 
 /*cria o container do card principal e das fotos*/
@@ -372,6 +585,7 @@ body{
     background: transparent;
     border: none;
     border-radius: 0;
+    box-sizing: border-box;
 }
 
 .produtos-venda {
@@ -411,94 +625,42 @@ body{
     transition: 0.3s;
 }
 
-.venda-seta:hover {
+.venda-seta:hover{
     background: #491f71;
     color: #fff;
 }
 /*SLIDER*/
-.venda-slider {
+.venda-slider{
     width: 100%;
     overflow: hidden;
+    padding: 12px 4px;
+    box-sizing: border-box;
 }
 
-.venda-lista {
+.venda-lista{
     display: flex;
     gap: 20px;
     width: 100%;
     transition: transform 0.4s ease;
+    box-sizing: border-box;
 }
 
-.venda-linha {
+.venda-linha{
     width: 100%;
     margin-bottom: 35px;
+    min-width: 0;
 }
 
-.venda-lista .produto {
+.venda-lista .produto{
     flex: 0 0 calc((100% - 60px) / 4);
     min-width: 0;
+    box-sizing: border-box;
 }
 
 /*GRADE FIXA DE PRODUTOS*/
 .venda-lista .produto {
     flex: 0 0 calc((100% - 60px) / 4);
     min-width: 0;
-}
-
-@media (max-width: 900px) {
-    .venda-lista .produto {
-        flex-basis: calc((100% - 20px) / 2);
-    }
-}
-
-@media (max-width: 600px) {
-    .venda-lista .produto {
-        flex-basis: 100%;
-    }
-}
-/* ================= RESPONSIVIDADE DOS PRODUTOS À VENDA ================= */
-
-@media (max-width: 900px){
-
-    #lista-produtos-venda .produto{
-        flex-basis: calc((100% - 20px) / 2);
-    }
-
-}
-
-@media (max-width: 600px){
-
-    .produtos-venda{
-        width: 92%;
-        margin: 40px auto;
-        padding: 18px 12px;
-    }
-
-    .venda-cabecalho{
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .venda-cabecalho h3{
-        font-size: 22px;
-    }
-
-    .venda-cabecalho p{
-        font-size: 13px;
-    }
-
-    .venda-controles{
-        align-self: flex-end;
-    }
-
-    .venda-seta{
-        width: 36px;
-        height: 36px;
-    }
-
-    #lista-produtos-venda .produto{
-        flex-basis: 100%;
-    }
-
 }
 
 /*cria o botao para adicionar ao carrinho*/
@@ -524,7 +686,6 @@ body{
     letter-spacing: 1px;
 }
   /*================= ENCOMENDA ======================*/
-
  .container-encomenda {
     width: 90%;
     max-width: 1440px;
@@ -571,7 +732,7 @@ body{
     transform: scale(1.05);
 }
 
-/*===============cria e mexe no carrinho===============*/
+/*===============CRIA E MEXE NO CARRINHO===============*/
 .carrinho{
     display: flex;
     align-items: center;
@@ -659,9 +820,9 @@ body{
 
     display: flex;
 
-    width: 35%; /*ALTERAÇÃO: tamanho proporcional à tela*/
+    width: 35%; /*tamanho proporcional à tela*/
     max-width: 500px;
-    min-width: 200px; /*NOVO: evita que fique pequena demais*/
+    min-width: 200px; /*evita que fique pequena demais*/
 
     height: 38px;
     background-color: #121218;
@@ -674,7 +835,7 @@ body{
 
 .barra-pesquisa input{
     flex: 1;
-    min-width: 0; /*NOVO: permite que o input encolha dentro da barra*/
+    min-width: 0; /*permite que o input encolha dentro da barra*/
 
     background-color: #121218;
     color: rgb(239, 231, 231);
@@ -858,7 +1019,7 @@ body{
 
 /*MAPA DA LOCALIZAÇÃO*/
 .footer-mapa{
-    width: 110%;
+    width: 100%;
     height: 200px;
     overflow: hidden;
     border-radius: 12px;
@@ -870,426 +1031,6 @@ body{
     height: 100%;
     border: 0;
 }
-/* ================= RESPONSIVIDADE ================= */
-
-/*adapta o site para tablets e telas menores que 900px*/
-
-@media (max-width: 900px){
-
-    .container-card-principal{
-        flex-wrap: wrap;
-    }
-
-    .card-principal{
-        width: 100%;
-        flex: auto;
-    }
-
-    .foto-card-principal{
-        width: 100%;
-        flex: auto;
-    }
-
-    .produtos{
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .barra-pesquisa{
-        width: 30%;
-    }
-}
-
-/*adapta o site para celulares*/
-
-@media (max-width: 600px){
-
-    .navbar{
-        padding: 5px 10px;
-    }
-
-    .navbar nav{
-        position: static;
-        transform: none;
-        width: auto;
-        height: auto;
-        background: transparent;
-    }
-
-    .navbar nav ul{
-        gap: 10px;
-        flex-wrap: wrap;
-    }
-
-    .navbar a{
-        font-size: 11px;
-    }
-
-    .barra-pesquisa{
-        display: none;
-    }
-
-    .container-card-principal{
-        width: 92%;
-        margin: 90px auto 30px;
-        gap: 15px;
-    }
-
-    .card-principal{
-        height: auto;
-        min-height: 230px;
-        padding: 20px;
-    }
-
-    .foto-card-principal img{
-        height: 220px;
-    }
-
-    .produtos{
-        grid-template-columns: 1fr;
-        width: 90%;
-        gap: 20px;
-    }
-
-    .produto img{
-        height: 230px;
-    }
-
-    .card-carrinho{
-        padding: 15px;
-    }
-
-    .item-carrinho{
-        gap: 15px;
-        padding: 10px;
-    }
-
-    .item-carrinho img{
-        width: 95px;
-        height: 110px;
-    }
-
-    .area-login{
-        padding: 20px;
-    }
-
-      .navbar{
-        padding: 5px 10px;
-    }
-
-    .navbar nav{
-        position: static;
-        transform: none;
-        width: 100%;
-        height: auto;
-        max-width: 100%;
-        background: transparent;
-    }
-
-    .navbar nav ul{
-        gap: 10px;
-        flex-wrap: wrap;
-    }
-
-    .navbar a{
-        font-size: 11px;
-    }
-
-    .barra-pesquisa{
-        display: none;
-    }
-
-    .container-card-principal{
-        margin-top: 110px;
-    }
-
-    .produtos{
-        grid-template-columns: 1fr;
-    }
-
-    .produto img{
-        height: 230px;
-    }
-
-    .item-carrinho{
-        flex-wrap: wrap;
-    }
-
-    .item-carrinho img{
-        width: 90px;
-        height: 90px;
-    }
-
-    .botao-finalizar{
-        max-width: 100%;
-        padding: 10px 15px;
-    }    
-}
-
-/* ================= RESPONSIVIDADE ================= */
-@media (max-width: 760px) {
-    .navbar {
-        height: auto;
-        flex-wrap: wrap;
-        padding: 10px 12px;
-        gap: 8px;
-    }
-
-    .navbar h1 {
-        margin: 0;
-        font-size: 16px;
-        letter-spacing: 1px;
-    }
-
-    .navbar h1 a {
-        font-size: 16px;
-    }
-
-    .barra-pesquisa {
-        position: static;
-        transform: none;
-        flex: 1;
-        min-width: 90px;
-        width: auto;
-        height: 32px;
-    }
-
-    .barra-pesquisa input {
-        font-size: 12px;
-        padding: 0 8px;
-    }
-
-    .user {
-        flex: 0;
-        gap: 8px;
-    }
-
-    .icone-user {
-        width: 34px;
-        height: 34px;
-        font-size: 22px !important;
-    }
-
-
-    .navbar nav {
-        top: 100%; 
-        width: 85%;
-        height: 38px;
-    }
-
-    .navbar nav ul {
-        gap: 18px;
-    }
-
-    .navbar a h3,
-    .navbar a {
-        font-size: 13px;
-        margin: 0;
-    }
-
-    /* --- 2. BANNER PRINCIPAL (Empilha o card roxo e as 2 fotos) --- */
-    .container-card-principal {
-        flex-direction: column;
-        width: 92%;
-        margin: 65px auto 30px;
-        gap: 15px;
-    }
-
-    .card-principal {
-        width: 100%;
-        height: auto;
-        padding: 24px 18px;
-        text-align: center;
-    }
-
-    .font-card-principal h2 {
-        margin-top: 0;
-        font-size: 22px;
-    }
-
-    .foto-card-principal {
-        width: 100%;
-        gap: 10px;
-    }
-
-    .foto-card-principal img {
-        width: calc(50% - 5px);
-        height: 190px;
-    }
-
-    .categoria-catalogo {
-        width: 92%;
-        min-height: auto;
-        margin: 30px auto;
-        padding: 18px 14px;
-    }
-
-    .categoria-catalogo h2 {
-        font-size: 26px;
-        margin: 0 0 5px 0;
-    }
-
-    .categorias {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 8px;
-        margin-top: 15px;
-    }
-
-    .categoria-card {
-        flex-direction: column;
-        height: auto;
-        border-radius: 12px;
-        overflow: hidden;
-        background-color: #e6e6e6;
-    }
-
-    .categoria-card img {
-        width: 100%;
-        height: 85px;
-        border-radius: 0;
-    }
-
-    .categoria-texto-card {
-        padding: 8px 4px;
-        justify-content: center;
-        text-align: center;
-    }
-
-    .categoria-texto-card span {
-        font-size: 12px;
-        font-weight: 700;
-        color: #0A0A0C;
-    }
-
-    /* --- 4. PRODUTOS EM DESTAQUE --- */
-    .card-produtos {
-        width: 92%;
-        min-height: auto;
-        margin: 30px auto;
-        padding: 18px 10px;
-    }
-
-    .produtos {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        width: 100%;
-        gap: 10px;
-        margin: 15px auto;
-    }
-
-    .produto {
-        min-height: auto;
-        padding: 8px;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-    }
-
-    .produto:hover {
-        transform: none;
-    }
-
-    .produto img {
-        height: 160px;
-    }
-
-    .produto h5 {
-        font-size: 14px;
-        margin: 8px 0 4px;
-    }
-
-    .adicionar-prod {
-        font-size: 13px;
-        padding: 8px 6px;
-        margin-bottom: 0;
-    }
-
-    /* --- 5. CARRINHO E LOGIN --- */
-    .card-carrinho {
-        padding: 15px;
-    }
-
-    .item-carrinho {
-        gap: 15px;
-        padding: 10px;
-    }
-
-    .item-carrinho img {
-        width: 95px;
-        height: 110px;
-    }
-
-    .area-login {
-        margin: 60px auto;
-        padding: 20px;
-    }
-
-    /*RODAPÉ*/
-
-footer,
-    .footer {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        padding: 40px 20px 80px; 
-        gap: 30px;
-    }
-
-    
-    .footer-conteudo, 
-    footer > div:first-child {
-        display: flex;
-        flex-direction: row;
-        justify-content: flex-start;
-        overflow-x: auto;            
-        scroll-snap-type: x mandatory; 
-        gap: 24px;
-        width: 100%;
-        padding: 20px;
-        -webkit-overflow-scrolling: touch;
-    }
-
-
-    .footer-redes,
-    .footer-list,
-    .footer-conteudo > div {
-        flex: 0 0 220px;        
-        scroll-snap-align: center;
-    }
-
-    .footer-redes,
-    .footer-list {
-        width: 100%;
-        align-items: center;
-    }
-
-    .footer-redes-sociais {
-        justify-content: center;
-        gap: 1rem;
-    }
-
-    .input-group {
-        width: 100%;
-        max-width: 300px;
-        margin: 10px auto 0;
-        padding: 4px 8px;
-    }
-
-    .input-group input {
-        padding: 8px;
-        font-size: 14px;
-        text-align: left;
-    }
-
-    .input-group button {
-        padding: 8px 12px;
-        border: none;
-        border-radius: 8px;
-        cursor: pointer;
-        flex-shrink: 0;
-    }
-}
-
-
 
 /* ================= ALTO CONTRASTE ================= */
 .btn_contraste{
