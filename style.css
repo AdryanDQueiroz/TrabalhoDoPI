@@ -629,11 +629,12 @@ body{
     background: #491f71;
     color: #fff;
 }
+
 /*SLIDER*/
 .venda-slider{
     width: 100%;
     overflow: hidden;
-    padding: 12px 4px;
+    padding: 20px 10px;
     box-sizing: border-box;
 }
 
