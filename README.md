@@ -10,6 +10,12 @@ A proposta é apresentar uma solução digital para a empresa, simulando a exper
 
 Atualmente, o projeto está em sua etapa de prototipação, com foco na estruturação, identidade visual, responsividade e experiência do usuário. As funcionalidades que dependem de processamento de dados ainda não possuem integração com banco de dados ou backend.
 
+## Acesse o protótipo
+
+**[Clique aqui para acessar o site da Camada Bruta](https://adryandqueiroz.github.io/TrabalhoDoPI/)**
+
+*O site está disponível para demonstração e navegação. Algumas funcionalidades ainda são representativas e não possuem integração com backend ou banco de dados.*
+
 ## Objetivo do projeto
 
 Desenvolver a interface de uma futura plataforma de comércio digital para a Camada Bruta, estabelecendo uma base visual e estrutural que permita futuras implementações de funcionalidades reais, como gerenciamento de produtos, autenticação de usuários, controle de estoque e processamento de pedidos.
@@ -28,15 +34,15 @@ Desenvolver a interface de uma futura plataforma de comércio digital para a Cam
 
 ## Tecnologias utilizadas
 
-| Tecnologia   | Aplicação                                 |
-| ------------ | ----------------------------------------- |
-| HTML5        | Estruturação do conteúdo.                 |
-| CSS3         | Estilização, layout e responsividade.     |
-| JavaScript   | Interações e comportamentos da interface. |
-| Font Awesome | Biblioteca de ícones.                     |
-| W3.CSS       | Recursos auxiliares de estilização.       |
-| VLibras      | Acessibilidade em Libras.                 |
-| Git e GitHub | Versionamento e hospedagem do projeto.    |
+| Tecnologia | Aplicação |
+|---|---|
+| HTML5 | Estruturação do conteúdo. |
+| CSS3 | Estilização, layout e responsividade. |
+| JavaScript | Interações e comportamentos da interface. |
+| Font Awesome | Biblioteca de ícones. |
+| W3.CSS | Recursos auxiliares de estilização. |
+| VLibras | Acessibilidade em Libras. |
+| Git e GitHub | Versionamento e hospedagem do projeto. |
 
 ## Futuras implementações
 
